@@ -1,0 +1,16 @@
+# Swift / Xcode
+.build/
+.swiftpm/
+*.xcodeproj/
+DerivedData/
+
+# Build output
+build/
+dist/
+*.dmg
+
+# wimlib is downloaded and built by scripts/build_wimlib.sh
+third_party/
+
+# macOS
+.DS_Store

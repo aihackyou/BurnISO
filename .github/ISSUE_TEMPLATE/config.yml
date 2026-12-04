@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Installation help (Gatekeeper, Full Disk Access)
+    url: https://github.com/aihackyou/BurnISO#install
+    about: Steps for the first launch and for Full Disk Access are in the README.
