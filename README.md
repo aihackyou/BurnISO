@@ -8,10 +8,10 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aihackyou/BurnISO/releases/latest"><img src="https://img.shields.io/badge/download-for%20macOS-1c73f5?logo=apple" alt="Download for macOS"></a>
-  <img src="https://img.shields.io/badge/macOS-13%2B-111111?logo=apple" alt="macOS 13 or later">
-  <img src="https://img.shields.io/badge/Apple%20silicon-M1%2B-111111" alt="Apple silicon">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-fa8521" alt="MIT licence"></a>
+  <a href="https://github.com/aihackyou/BurnISO/releases/latest"><img src="docs/images/badges/download.svg" alt="Download for macOS"></a>
+  <img src="docs/images/badges/macos.svg" alt="macOS 13 or later">
+  <img src="docs/images/badges/apple-silicon.svg" alt="Apple silicon">
+  <a href="LICENSE"><img src="docs/images/badges/license.svg" alt="MIT licence"></a>
 </p>
 
 ---

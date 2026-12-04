@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="123" height="20" role="img" aria-label="Apple silicon: M1+">
+<linearGradient id="s" x2="0" y2="100%"><stop offset="0" stop-color="#bbb" stop-opacity=".1"/><stop offset="1" stop-opacity=".1"/></linearGradient>
+<clipPath id="r"><rect width="123" height="20" rx="3" fill="#fff"/></clipPath>
+<g clip-path="url(#r)"><rect width="83.5" height="20" fill="#555"/><rect x="83.5" width="39.7" height="20" fill="#111111"/><rect width="123" height="20" fill="url(#s)"/></g>
+<g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" font-size="11">
+<text x="41.8" y="15" fill="#010101" fill-opacity=".3" textLength="69.5" lengthAdjust="spacingAndGlyphs">Apple silicon</text><text x="41.8" y="14" textLength="69.5" lengthAdjust="spacingAndGlyphs">Apple silicon</text>
+<text x="103.4" y="15" fill="#010101" fill-opacity=".3" textLength="25.7" lengthAdjust="spacingAndGlyphs">M1+</text><text x="103.4" y="14" textLength="25.7" lengthAdjust="spacingAndGlyphs">M1+</text>
+</g></svg>
